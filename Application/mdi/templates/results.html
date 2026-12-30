@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% block content %}
+<h1>Analysis completed</h1><p>{{ p.name }} · {{ p.completed_at }} UTC · Scoring version {{ p.scoring_model_version_id }}</p>
+<details><summary>Results</summary>
+<section><h2>{{ net.verdict }}</h2>Your total (R) is {% if net.net_total > 0 %}+{% endif %}{{ net.net_total }} (−3200 to +3200)</section>
+<div class="grid"><section><h2>Dimension scores by rank</h2>
+{% for d in dims %}<p class="{% if d.total < 0 %}negative{% elif d.total > 0 %}positive{% else %}zero{% endif %}">
+<b>{{ d.rank_group }} · {{ d.name }} ({{ d.category.code }})</b> · {{ d.category.group_code|title }}<br>
+{% if d.total > 0 %}+{% endif %}{{ d.total }} / {% if d.total > 0 %}+{% endif %}{{ d.metre_percentage|floatformat:"-3u" }}%
+<svg viewBox="0 0 1600 42" width="100%" aria-hidden="true"><rect width="1600" height="42" fill="currentColor" opacity=".1"/><rect x="{% if d.total < 0 %}{{ d.total|add:800 }}{% else %}800{% endif %}" width="{{ d.width }}" height="42" fill="currentColor"/><path d="M800 0v42" stroke="currentColor" stroke-width="4"/></svg></p>{% endfor %}
+<div class="row axis"><span>−800 / −100%</span><span>0</span><span>+800 / +100%</span></div>
+<p>Your highest score comes first. Bars point right for positive scores and left for negative scores. Each percentage shows how far your score is from zero compared with the maximum of 800.</p></section>
+<section><h2>Your archetypes</h2>
+<p>An archetype is a name for the order of your four scores. The first letter shows your highest score.</p>{% if matches|length > 1 %}<p>Some of your scores are equal, so you have {{ matches|length }} equally compatible profiles. Read them together when thinking about your results.</p>{% endif %}
+<div class="types" tabindex="0">{% for m in matches %}<p><b>{{ m.acronym }} · {{ m.recorded_name|capfirst }}</b><br>{{ m.archetype.description }}</p>{% endfor %}</div></section></div>
+<section><h2>Polarity</h2>
+{% for a in polarities %}<p>{{ a.scope|title }} · {{ a.percentage|default_if_none:0|floatformat:"2u" }}% — {{ a.description }}<br><progress max="100" value="{{ a.percentage|default_if_none:0|floatformat:'2u' }}" aria-label="{{ a.scope }}"></progress></p>{% endfor %}
+A higher percentage means your positive and negative scores balance each other more closely. It doesn’t mean you feel more strongly.</section>
+<section><h2>Extra quiz · {% if extra.eligible %}{{ extra.state }}{% else %}not applicable{% endif %}</h2>
+<p>{% if extra.eligible %}You had the option to take the extra quiz because all four scores fell between −100 and +100.{% else %}At least one of your scores was below −100 or above +100, so the extra quiz didn’t apply.{% endif %}</p>
+{% if extra.state == 'completed' %}<b>{{ extra.classification }}</b><p>Neutrality {{ extra.neutrality_score }} · Disinterest {{ extra.disinterest_score }} (each −800 to +800)</p>{% endif %}</section>
+</details>
+<details><summary>Codex</summary>{% include "reference.html" %}</details>
+{% endblock %}

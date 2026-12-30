@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Motivation Dimension Identifier{% endblock %} · MDI</title>
+<link rel="stylesheet" href="/static/home.css">
+<script defer src="/static/site.js"></script>
+</head>
+<body>
+<header><nav aria-label="Main">
+<b class="brand">MDI</b>
+<a href="/">Home</a><a href="/quiz/">Quiz</a><a href="/codex/">Codex</a><a href="/data/">Data</a>
+<a href="/settings/">Display settings</a>
+{% include 'controls.html' %}
+</nav></header>
+<main>
+<div id="message" role="status"></div>
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+{% block content %}{% endblock %}
+</main>
+</body></html>

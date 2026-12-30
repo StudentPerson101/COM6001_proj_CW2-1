@@ -1,0 +1,338 @@
+[
+  {
+    "pair_id": "INT-P01-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 1,
+    "pair_index": 1,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "INT-P02-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 1,
+    "pair_index": 2,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "INT-P03-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 1,
+    "pair_index": 3,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "INT-P04-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 1,
+    "pair_index": 4,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "INT-P05-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 1,
+    "pair_index": 5,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "INT-P06-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 1,
+    "pair_index": 6,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "INT-P07-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 1,
+    "pair_index": 7,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "INT-P08-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 1,
+    "pair_index": 8,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "EXT-P01-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 2,
+    "pair_index": 1,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "EXT-P02-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 2,
+    "pair_index": 2,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "EXT-P03-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 2,
+    "pair_index": 3,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "EXT-P04-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 2,
+    "pair_index": 4,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "EXT-P05-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 2,
+    "pair_index": 5,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "EXT-P06-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 2,
+    "pair_index": 6,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "EXT-P07-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 2,
+    "pair_index": 7,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "EXT-P08-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 2,
+    "pair_index": 8,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "TEC-P01-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 3,
+    "pair_index": 1,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "TEC-P02-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 3,
+    "pair_index": 2,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "TEC-P03-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 3,
+    "pair_index": 3,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "TEC-P04-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 3,
+    "pair_index": 4,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "TEC-P05-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 3,
+    "pair_index": 5,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "TEC-P06-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 3,
+    "pair_index": 6,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "TEC-P07-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 3,
+    "pair_index": 7,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "TEC-P08-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 3,
+    "pair_index": 8,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "CON-P01-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 4,
+    "pair_index": 1,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "CON-P02-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 4,
+    "pair_index": 2,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "CON-P03-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 4,
+    "pair_index": 3,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "CON-P04-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 4,
+    "pair_index": 4,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "CON-P05-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 4,
+    "pair_index": 5,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "CON-P06-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 4,
+    "pair_index": 6,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "CON-P07-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 4,
+    "pair_index": 7,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "CON-P08-v1",
+    "bank_version_id": "primary-bank-v1",
+    "category_id": 4,
+    "pair_index": 8,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "NEU-P01-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 5,
+    "pair_index": 1,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "NEU-P02-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 5,
+    "pair_index": 2,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "NEU-P03-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 5,
+    "pair_index": 3,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "NEU-P04-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 5,
+    "pair_index": 4,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "NEU-P05-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 5,
+    "pair_index": 5,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "NEU-P06-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 5,
+    "pair_index": 6,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "NEU-P07-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 5,
+    "pair_index": 7,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "NEU-P08-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 5,
+    "pair_index": 8,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "DIS-P01-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 6,
+    "pair_index": 1,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "DIS-P02-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 6,
+    "pair_index": 2,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "DIS-P03-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 6,
+    "pair_index": 3,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "DIS-P04-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 6,
+    "pair_index": 4,
+    "scoring_key": 1
+  },
+  {
+    "pair_id": "DIS-P05-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 6,
+    "pair_index": 5,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "DIS-P06-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 6,
+    "pair_index": 6,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "DIS-P07-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 6,
+    "pair_index": 7,
+    "scoring_key": -1
+  },
+  {
+    "pair_id": "DIS-P08-v1",
+    "bank_version_id": "supplementary-bank-v1",
+    "category_id": 6,
+    "pair_index": 8,
+    "scoring_key": -1
+  }
+]

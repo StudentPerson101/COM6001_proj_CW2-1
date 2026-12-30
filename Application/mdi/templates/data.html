@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% block content %}
+<h1>Data</h1><p>Open a project to continue your quiz, review answers or download your data. Your newest project appears first.</p>
+{% if projects %}{% include 'exports.html' with key='all' %}{% endif %}
+{% for p in projects %}
+<details><summary>{{ p.name }} · {{ p.created_at|date:"Y-m-d H:i:s" }} UTC · {% if p.completed_at %}Completed{% elif p.status == "primary_draft" %}Primary incomplete{% else %}Supplementary pending{% endif %}</summary>
+<p>Project ID {{ p.pk }} · Scoring version {{ p.scoring_model_version_id }}{% if p.completed_at %} · Completed {{ p.completed_at }} UTC{% endif %}</p>
+<div class="row">
+<a href="/project/{{ p.pk }}/" class="primary">{% if p.completed_at %}View results{% else %}Resume{% endif %}</a>
+<a href="/review/{{ p.pk }}/">Review answers</a>
+{% if p.completed_at %}<form method="post">{% csrf_token %}<input type="hidden" name="project" value="{{ p.pk }}"><button name="action" value="copy">Create and edit a copy</button></form>{% endif %}
+{% include 'exports.html' with key=p.pk %}
+</div>
+<details><summary>Rename</summary><form method="post">{% csrf_token %}<input type="hidden" name="project" value="{{ p.pk }}"><label>Project name <input name="name" value="{{ p.name }}" required></label> <button name="action" value="rename">Save name</button></form></details>
+{% include 'delete.html' %}
+</details>
+{% empty %}<section>No saved projects yet. <a href="/quiz/">Start a quiz</a></section>{% endfor %}
+{% if projects %}{% include 'delete.html' with bulk=True %}{% endif %}
+{% endblock %}

@@ -1,0 +1,578 @@
+[
+  {
+    "versioned_id": "INT-01-v1",
+    "pair_id": "INT-P01-v1",
+    "variant_code": "A",
+    "statement": "I find engaging with this discipline enjoyable in its own right."
+  },
+  {
+    "versioned_id": "INT-04-v1",
+    "pair_id": "INT-P01-v1",
+    "variant_code": "B",
+    "statement": "I find the process of learning about this discipline personally satisfying."
+  },
+  {
+    "versioned_id": "INT-02-v1",
+    "pair_id": "INT-P02-v1",
+    "variant_code": "A",
+    "statement": "I feel a natural curiosity towards this discipline."
+  },
+  {
+    "versioned_id": "INT-07-v1",
+    "pair_id": "INT-P02-v1",
+    "variant_code": "B",
+    "statement": "I find myself fascinated by this discipline."
+  },
+  {
+    "versioned_id": "INT-03-v1",
+    "pair_id": "INT-P03-v1",
+    "variant_code": "A",
+    "statement": "The prospect of spending time exploring this discipline excites me."
+  },
+  {
+    "versioned_id": "INT-06-v1",
+    "pair_id": "INT-P03-v1",
+    "variant_code": "B",
+    "statement": "Discovering something new about this discipline brings me pleasure."
+  },
+  {
+    "versioned_id": "INT-05-v1",
+    "pair_id": "INT-P04-v1",
+    "variant_code": "A",
+    "statement": "I am drawn to this discipline for the experience of engaging with it."
+  },
+  {
+    "versioned_id": "INT-08-v1",
+    "pair_id": "INT-P04-v1",
+    "variant_code": "B",
+    "statement": "I consider spending time engaging with this discipline worthwhile in itself."
+  },
+  {
+    "versioned_id": "INT-09-v1",
+    "pair_id": "INT-P05-v1",
+    "variant_code": "A",
+    "statement": "I find engaging with this discipline rather dull."
+  },
+  {
+    "versioned_id": "INT-11-v1",
+    "pair_id": "INT-P05-v1",
+    "variant_code": "B",
+    "statement": "I derive little pleasure from learning about this discipline."
+  },
+  {
+    "versioned_id": "INT-10-v1",
+    "pair_id": "INT-P06-v1",
+    "variant_code": "A",
+    "statement": "This discipline does little to stimulate my curiosity."
+  },
+  {
+    "versioned_id": "INT-15-v1",
+    "pair_id": "INT-P06-v1",
+    "variant_code": "B",
+    "statement": "Discovering more about this discipline rarely captures my interest."
+  },
+  {
+    "versioned_id": "INT-12-v1",
+    "pair_id": "INT-P07-v1",
+    "variant_code": "A",
+    "statement": "The prospect of further involvement with this discipline leaves me unenthusiastic."
+  },
+  {
+    "versioned_id": "INT-13-v1",
+    "pair_id": "INT-P07-v1",
+    "variant_code": "B",
+    "statement": "The experience of engaging with this discipline holds little appeal for me."
+  },
+  {
+    "versioned_id": "INT-14-v1",
+    "pair_id": "INT-P08-v1",
+    "variant_code": "A",
+    "statement": "I find the process of exploring this discipline personally unsatisfying."
+  },
+  {
+    "versioned_id": "INT-16-v1",
+    "pair_id": "INT-P08-v1",
+    "variant_code": "B",
+    "statement": "I would find spending time on this discipline purely for its own sake unrewarding."
+  },
+  {
+    "versioned_id": "EXT-01-v1",
+    "pair_id": "EXT-P01-v1",
+    "variant_code": "A",
+    "statement": "The outcomes I could achieve through this discipline contribute to its appeal."
+  },
+  {
+    "versioned_id": "EXT-08-v1",
+    "pair_id": "EXT-P01-v1",
+    "variant_code": "B",
+    "statement": "What I could gain from pursuing this discipline adds to its attractiveness."
+  },
+  {
+    "versioned_id": "EXT-02-v1",
+    "pair_id": "EXT-P02-v1",
+    "variant_code": "A",
+    "statement": "I am drawn to this discipline because of the opportunities it could provide."
+  },
+  {
+    "versioned_id": "EXT-06-v1",
+    "pair_id": "EXT-P02-v1",
+    "variant_code": "B",
+    "statement": "I am attracted to this discipline because it could serve as a stepping stone towards something else."
+  },
+  {
+    "versioned_id": "EXT-03-v1",
+    "pair_id": "EXT-P03-v1",
+    "variant_code": "A",
+    "statement": "The potential benefits of this discipline to other areas of my life motivate me to pursue it."
+  },
+  {
+    "versioned_id": "EXT-04-v1",
+    "pair_id": "EXT-P03-v1",
+    "variant_code": "B",
+    "statement": "I find this discipline appealing as a means of achieving my personal goals."
+  },
+  {
+    "versioned_id": "EXT-05-v1",
+    "pair_id": "EXT-P04-v1",
+    "variant_code": "A",
+    "statement": "The prospect of gaining advantages through this discipline encourages my interest in it."
+  },
+  {
+    "versioned_id": "EXT-07-v1",
+    "pair_id": "EXT-P04-v1",
+    "variant_code": "B",
+    "statement": "The possibility of improving my future circumstances through this discipline motivates me."
+  },
+  {
+    "versioned_id": "EXT-09-v1",
+    "pair_id": "EXT-P05-v1",
+    "variant_code": "A",
+    "statement": "The potential rewards associated with pursuing this discipline hold little appeal for me."
+  },
+  {
+    "versioned_id": "EXT-16-v1",
+    "pair_id": "EXT-P05-v1",
+    "variant_code": "B",
+    "statement": "I am largely uninfluenced by what pursuing this discipline might enable me to obtain."
+  },
+  {
+    "versioned_id": "EXT-10-v1",
+    "pair_id": "EXT-P06-v1",
+    "variant_code": "A",
+    "statement": "The opportunities arising from this discipline have little influence on my interest in it."
+  },
+  {
+    "versioned_id": "EXT-12-v1",
+    "pair_id": "EXT-P06-v1",
+    "variant_code": "B",
+    "statement": "I feel little motivation to pursue this discipline based on where it might eventually lead."
+  },
+  {
+    "versioned_id": "EXT-11-v1",
+    "pair_id": "EXT-P07-v1",
+    "variant_code": "A",
+    "statement": "The usefulness of this discipline in achieving broader personal objectives does little to attract me."
+  },
+  {
+    "versioned_id": "EXT-14-v1",
+    "pair_id": "EXT-P07-v1",
+    "variant_code": "B",
+    "statement": "The potential contributions of this discipline to other areas of my life do little to encourage my interest."
+  },
+  {
+    "versioned_id": "EXT-13-v1",
+    "pair_id": "EXT-P08-v1",
+    "variant_code": "A",
+    "statement": "The advantages I could obtain through this discipline contribute little to my desire to pursue it."
+  },
+  {
+    "versioned_id": "EXT-15-v1",
+    "pair_id": "EXT-P08-v1",
+    "variant_code": "B",
+    "statement": "The prospect of improving my circumstances through this discipline holds little motivational value for me."
+  },
+  {
+    "versioned_id": "TEC-01-v1",
+    "pair_id": "TEC-P01-v1",
+    "variant_code": "A",
+    "statement": "Particular topics within this discipline are a source of interest to me."
+  },
+  {
+    "versioned_id": "TEC-07-v1",
+    "pair_id": "TEC-P01-v1",
+    "variant_code": "B",
+    "statement": "The specific knowledge contained within this discipline stimulates my curiosity."
+  },
+  {
+    "versioned_id": "TEC-02-v1",
+    "pair_id": "TEC-P02-v1",
+    "variant_code": "A",
+    "statement": "I am drawn to the kinds of problems addressed within this discipline."
+  },
+  {
+    "versioned_id": "TEC-03-v1",
+    "pair_id": "TEC-P02-v1",
+    "variant_code": "B",
+    "statement": "The methods employed within this discipline contribute to its appeal."
+  },
+  {
+    "versioned_id": "TEC-04-v1",
+    "pair_id": "TEC-P03-v1",
+    "variant_code": "A",
+    "statement": "I am interested in understanding how individual elements of this discipline work."
+  },
+  {
+    "versioned_id": "TEC-08-v1",
+    "pair_id": "TEC-P03-v1",
+    "variant_code": "B",
+    "statement": "I am interested in how individual concepts within this discipline relate to one another."
+  },
+  {
+    "versioned_id": "TEC-05-v1",
+    "pair_id": "TEC-P04-v1",
+    "variant_code": "A",
+    "statement": "The activities that make up this discipline contribute to my desire to engage with it."
+  },
+  {
+    "versioned_id": "TEC-06-v1",
+    "pair_id": "TEC-P04-v1",
+    "variant_code": "B",
+    "statement": "I find the prospect of exploring particular aspects of this discipline in depth appealing."
+  },
+  {
+    "versioned_id": "TEC-09-v1",
+    "pair_id": "TEC-P05-v1",
+    "variant_code": "A",
+    "statement": "The specific subject matter covered by this discipline does little to attract me."
+  },
+  {
+    "versioned_id": "TEC-10-v1",
+    "pair_id": "TEC-P05-v1",
+    "variant_code": "B",
+    "statement": "The finer details of this discipline rarely capture my interest."
+  },
+  {
+    "versioned_id": "TEC-11-v1",
+    "pair_id": "TEC-P06-v1",
+    "variant_code": "A",
+    "statement": "The particular tasks involved in this discipline hold little appeal for me."
+  },
+  {
+    "versioned_id": "TEC-15-v1",
+    "pair_id": "TEC-P06-v1",
+    "variant_code": "B",
+    "statement": "The approaches used within this discipline contribute little to my interest in it."
+  },
+  {
+    "versioned_id": "TEC-12-v1",
+    "pair_id": "TEC-P07-v1",
+    "variant_code": "A",
+    "statement": "I have little interest in the problems that this discipline seeks to address."
+  },
+  {
+    "versioned_id": "TEC-13-v1",
+    "pair_id": "TEC-P07-v1",
+    "variant_code": "B",
+    "statement": "Examining individual areas of this discipline in greater depth does little to excite me."
+  },
+  {
+    "versioned_id": "TEC-14-v1",
+    "pair_id": "TEC-P08-v1",
+    "variant_code": "A",
+    "statement": "I feel little curiosity about how particular aspects of this discipline operate."
+  },
+  {
+    "versioned_id": "TEC-16-v1",
+    "pair_id": "TEC-P08-v1",
+    "variant_code": "B",
+    "statement": "The relationships between individual elements of this discipline hold little interest for me."
+  },
+  {
+    "versioned_id": "CON-01-v1",
+    "pair_id": "CON-P01-v1",
+    "variant_code": "A",
+    "statement": "I am drawn to what this discipline represents as a whole."
+  },
+  {
+    "versioned_id": "CON-05-v1",
+    "pair_id": "CON-P01-v1",
+    "variant_code": "B",
+    "statement": "I find meaning in the idea of pursuing this discipline."
+  },
+  {
+    "versioned_id": "CON-02-v1",
+    "pair_id": "CON-P02-v1",
+    "variant_code": "A",
+    "statement": "The broader significance of pursuing this discipline contributes to its appeal."
+  },
+  {
+    "versioned_id": "CON-06-v1",
+    "pair_id": "CON-P02-v1",
+    "variant_code": "B",
+    "statement": "I am attracted to the place this discipline occupies within the broader landscape of human knowledge."
+  },
+  {
+    "versioned_id": "CON-03-v1",
+    "pair_id": "CON-P03-v1",
+    "variant_code": "A",
+    "statement": "The underlying purpose of this discipline is a source of interest to me."
+  },
+  {
+    "versioned_id": "CON-07-v1",
+    "pair_id": "CON-P03-v1",
+    "variant_code": "B",
+    "statement": "The significance of the larger questions to which this discipline relates stimulates my interest."
+  },
+  {
+    "versioned_id": "CON-04-v1",
+    "pair_id": "CON-P04-v1",
+    "variant_code": "A",
+    "statement": "The general perspective on the world associated with this discipline appeals to me."
+  },
+  {
+    "versioned_id": "CON-08-v1",
+    "pair_id": "CON-P04-v1",
+    "variant_code": "B",
+    "statement": "I am drawn to the wider implications of this discipline for how we understand the world."
+  },
+  {
+    "versioned_id": "CON-09-v1",
+    "pair_id": "CON-P05-v1",
+    "variant_code": "A",
+    "statement": "What this discipline symbolises holds little appeal for me."
+  },
+  {
+    "versioned_id": "CON-13-v1",
+    "pair_id": "CON-P05-v1",
+    "variant_code": "B",
+    "statement": "I attach little personal meaning to the notion of pursuing this discipline."
+  },
+  {
+    "versioned_id": "CON-10-v1",
+    "pair_id": "CON-P06-v1",
+    "variant_code": "A",
+    "statement": "The wider significance of this discipline does little to stimulate my interest."
+  },
+  {
+    "versioned_id": "CON-14-v1",
+    "pair_id": "CON-P06-v1",
+    "variant_code": "B",
+    "statement": "The role this discipline occupies within human understanding does little to attract me."
+  },
+  {
+    "versioned_id": "CON-11-v1",
+    "pair_id": "CON-P07-v1",
+    "variant_code": "A",
+    "statement": "The overarching aims of this discipline contribute little to my desire to pursue it."
+  },
+  {
+    "versioned_id": "CON-16-v1",
+    "pair_id": "CON-P07-v1",
+    "variant_code": "B",
+    "statement": "The fundamental ideas that give this discipline its overall identity hold little appeal for me."
+  },
+  {
+    "versioned_id": "CON-12-v1",
+    "pair_id": "CON-P08-v1",
+    "variant_code": "A",
+    "statement": "The broader perspective embodied by this discipline leaves me largely unenthusiastic."
+  },
+  {
+    "versioned_id": "CON-15-v1",
+    "pair_id": "CON-P08-v1",
+    "variant_code": "B",
+    "statement": "I feel little curiosity about the broader implications associated with this discipline."
+  },
+  {
+    "versioned_id": "NEU-01-v1",
+    "pair_id": "NEU-P01-v1",
+    "variant_code": "A",
+    "statement": "I find aspects of this discipline appealing and unappealing to a similar degree."
+  },
+  {
+    "versioned_id": "NEU-06-v1",
+    "pair_id": "NEU-P01-v1",
+    "variant_code": "B",
+    "statement": "My overall impression of this discipline reflects a balance between its favourable and unfavourable aspects."
+  },
+  {
+    "versioned_id": "NEU-02-v1",
+    "pair_id": "NEU-P02-v1",
+    "variant_code": "A",
+    "statement": "My positive and negative impressions of this discipline tend to offset one another."
+  },
+  {
+    "versioned_id": "NEU-03-v1",
+    "pair_id": "NEU-P02-v1",
+    "variant_code": "B",
+    "statement": "My reasons for and against pursuing this discipline carry similar weight."
+  },
+  {
+    "versioned_id": "NEU-04-v1",
+    "pair_id": "NEU-P03-v1",
+    "variant_code": "A",
+    "statement": "My enthusiasm for pursuing this discipline is matched by reservations about it."
+  },
+  {
+    "versioned_id": "NEU-08-v1",
+    "pair_id": "NEU-P03-v1",
+    "variant_code": "B",
+    "statement": "My interest in pursuing this discipline is counterbalanced by an equally strong reluctance."
+  },
+  {
+    "versioned_id": "NEU-05-v1",
+    "pair_id": "NEU-P04-v1",
+    "variant_code": "A",
+    "statement": "I feel pulled towards and away from this discipline to a similar extent."
+  },
+  {
+    "versioned_id": "NEU-07-v1",
+    "pair_id": "NEU-P04-v1",
+    "variant_code": "B",
+    "statement": "Considering involvement in this discipline evokes opposing feelings of similar strength."
+  },
+  {
+    "versioned_id": "NEU-09-v1",
+    "pair_id": "NEU-P05-v1",
+    "variant_code": "A",
+    "statement": "My feelings about pursuing this discipline tend to be one-sided."
+  },
+  {
+    "versioned_id": "NEU-14-v1",
+    "pair_id": "NEU-P05-v1",
+    "variant_code": "B",
+    "statement": "I have a distinct inclination either towards or away from pursuing this discipline."
+  },
+  {
+    "versioned_id": "NEU-10-v1",
+    "pair_id": "NEU-P06-v1",
+    "variant_code": "A",
+    "statement": "I rarely experience opposing positive and negative reactions towards this discipline."
+  },
+  {
+    "versioned_id": "NEU-12-v1",
+    "pair_id": "NEU-P06-v1",
+    "variant_code": "B",
+    "statement": "I do not feel pulled in opposing directions when considering this discipline."
+  },
+  {
+    "versioned_id": "NEU-11-v1",
+    "pair_id": "NEU-P07-v1",
+    "variant_code": "A",
+    "statement": "My reasons for and against pursuing this discipline carry noticeably different weight."
+  },
+  {
+    "versioned_id": "NEU-13-v1",
+    "pair_id": "NEU-P07-v1",
+    "variant_code": "B",
+    "statement": "The appealing and unappealing aspects of this discipline do not balance each other for me."
+  },
+  {
+    "versioned_id": "NEU-15-v1",
+    "pair_id": "NEU-P08-v1",
+    "variant_code": "A",
+    "statement": "My enthusiasm and reservations about pursuing this discipline are rarely of similar strength."
+  },
+  {
+    "versioned_id": "NEU-16-v1",
+    "pair_id": "NEU-P08-v1",
+    "variant_code": "B",
+    "statement": "I rarely experience mixed feelings about this discipline that leave me in a middle position."
+  },
+  {
+    "versioned_id": "DIS-01-v1",
+    "pair_id": "DIS-P01-v1",
+    "variant_code": "A",
+    "statement": "I feel little inclination to pursue this discipline."
+  },
+  {
+    "versioned_id": "DIS-07-v1",
+    "pair_id": "DIS-P01-v1",
+    "variant_code": "B",
+    "statement": "I rarely feel compelled to explore the possibility of pursuing this discipline."
+  },
+  {
+    "versioned_id": "DIS-02-v1",
+    "pair_id": "DIS-P02-v1",
+    "variant_code": "A",
+    "statement": "The prospect of pursuing this discipline holds little personal significance for me."
+  },
+  {
+    "versioned_id": "DIS-08-v1",
+    "pair_id": "DIS-P02-v1",
+    "variant_code": "B",
+    "statement": "Whether or not I ever engage with this discipline is of little concern to me."
+  },
+  {
+    "versioned_id": "DIS-03-v1",
+    "pair_id": "DIS-P03-v1",
+    "variant_code": "A",
+    "statement": "I feel little curiosity about becoming involved in this discipline."
+  },
+  {
+    "versioned_id": "DIS-04-v1",
+    "pair_id": "DIS-P03-v1",
+    "variant_code": "B",
+    "statement": "I struggle to identify reasons that make me want to engage with this discipline."
+  },
+  {
+    "versioned_id": "DIS-05-v1",
+    "pair_id": "DIS-P04-v1",
+    "variant_code": "A",
+    "statement": "The possibility of pursuing this discipline evokes little emotional response in me."
+  },
+  {
+    "versioned_id": "DIS-06-v1",
+    "pair_id": "DIS-P04-v1",
+    "variant_code": "B",
+    "statement": "I feel neither particularly drawn towards nor repelled by this discipline."
+  },
+  {
+    "versioned_id": "DIS-09-v1",
+    "pair_id": "DIS-P05-v1",
+    "variant_code": "A",
+    "statement": "I can identify reasons that give me a genuine desire to pursue this discipline."
+  },
+  {
+    "versioned_id": "DIS-15-v1",
+    "pair_id": "DIS-P05-v1",
+    "variant_code": "B",
+    "statement": "I feel motivated to consider becoming involved in this discipline."
+  },
+  {
+    "versioned_id": "DIS-10-v1",
+    "pair_id": "DIS-P06-v1",
+    "variant_code": "A",
+    "statement": "The possibility of becoming involved in this discipline matters to me."
+  },
+  {
+    "versioned_id": "DIS-14-v1",
+    "pair_id": "DIS-P06-v1",
+    "variant_code": "B",
+    "statement": "I care about whether this discipline forms part of my future pursuits."
+  },
+  {
+    "versioned_id": "DIS-11-v1",
+    "pair_id": "DIS-P07-v1",
+    "variant_code": "A",
+    "statement": "I feel a noticeable inclination towards exploring this discipline further."
+  },
+  {
+    "versioned_id": "DIS-16-v1",
+    "pair_id": "DIS-P07-v1",
+    "variant_code": "B",
+    "statement": "There is something about the prospect of pursuing this discipline that captures my attention."
+  },
+  {
+    "versioned_id": "DIS-12-v1",
+    "pair_id": "DIS-P08-v1",
+    "variant_code": "A",
+    "statement": "The idea of pursuing this discipline evokes a meaningful emotional response in me."
+  },
+  {
+    "versioned_id": "DIS-13-v1",
+    "pair_id": "DIS-P08-v1",
+    "variant_code": "B",
+    "statement": "I have a definite inclination either towards or away from engaging with this discipline."
+  }
+]

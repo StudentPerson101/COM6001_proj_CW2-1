@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "mode": "light",
+    "light_text": "#1F2937",
+    "light_fill": "#FFFFFF",
+    "light_border": "#64748B",
+    "dark_text": "#F1F5F9",
+    "dark_fill": "#1E293B",
+    "dark_border": "#94A3B8"
+  }
+]

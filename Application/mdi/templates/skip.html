@@ -1,0 +1,3 @@
+<details><summary>Skip supplementary quiz</summary>
+<p>If you skip, you’ll see your main results now. You can still read any extra answers you saved, but you won’t be able to change them or get a score for them.</p>
+<form method="post" action="/decision/{{ p.pk }}/">{% csrf_token %}<button name="action" value="skip">Confirm skip</button></form></details>

@@ -1,0 +1,6 @@
+<details><summary class="danger">Delete {% if bulk %}all project data{% else %}this project{% endif %}</summary>
+<form method="post">{% csrf_token %}
+{% if not bulk %}<input type="hidden" name="project" value="{{ p.pk }}">{% endif %}
+<p>You’re about to permanently delete the saved questions, answers and results for {% if bulk %}every saved project{% else %}{{ p.name }}{% endif %}. Any files you downloaded or backed up will stay where you saved them.</p>
+<label><input type="checkbox" name="confirm" value="yes" required> I understand this cannot be undone.</label>
+<button name="action" value="{% if bulk %}clear{% else %}delete{% endif %}">Confirm deletion</button></form></details>

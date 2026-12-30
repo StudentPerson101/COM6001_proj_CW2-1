@@ -1,0 +1,16 @@
+[
+  {
+    "version_id": "primary-model-v1",
+    "stage": "PRIMARY",
+    "algorithm_key": "primary-v8",
+    "reference_version": "mdi-reference-v1",
+    "codex_version": "mdi-codex-v1"
+  },
+  {
+    "version_id": "supplementary-model-v1",
+    "stage": "SUPPLEMENTARY",
+    "algorithm_key": "supplementary-v8",
+    "reference_version": "mdi-reference-v1",
+    "codex_version": "mdi-codex-v1"
+  }
+]

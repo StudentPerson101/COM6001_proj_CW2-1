@@ -1,0 +1,7 @@
+<section><h2>Reading your profile</h2>
+<p>Bars extend left for negative scores and right for positive scores. Each percentage measures one dimension against its maximum. Polarity measures the balance of opposite signs, independently of strength. Zero can reflect cancellation. It cannot establish neutrality or disinterest.</p>
+{% for name,d in categories %}<p><b>{{ name }} · {{ d.short_definition|upper }}</b> — {{ d.full_definition }}</p>{% endfor %}</section>
+{% for s in sections %}<details><summary>{{ s.title }}</summary><p>{{ s.body }}</p></details>{% endfor %}
+<h2>Archetype directory</h2>
+<p>Each letter stands for one of your four main scores. Read them from highest to lowest. Even your highest score can be negative. If your scores tie or are close to zero, read the descriptions alongside the numbers. These profiles have not been scientifically validated.</p>
+{% for a in types %}<details><summary>{{ a.acronym }} · {{ a.name|capfirst }}</summary><p>{{ a.description }}</p></details>{% endfor %}

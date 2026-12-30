@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% block content %}
+<h1>{{ stage|title }} questionnaire</h1><h2>{{ p.name }}</h2>
+<p>Move the slider or type a whole number from −100 to +100. If you feel neutral, select “Choose zero”. Leaving the slider where it starts won’t count as an answer.</p>
+<form method="post" id="quiz">{% csrf_token %}
+<div class="row counts"><strong id="count"></strong><progress max="{{ rows|length }}" value="0" aria-label="Answered"></progress><span id="feedback" role="status"></span></div>
+{% for q in rows %}
+<section class="question" data-url="/save/{{ p.pk }}/{{ q.id }}/" data-revision="{{ q.revision }}">
+<strong id="q{{ q.index }}">{{ q.index }}. {{ q.statement }}</strong>
+<div class="row"><div class="scale">
+<input type="range" aria-labelledby="q{{ q.index }}" min="-100" max="100" value="{{ q.raw|default_if_none:0 }}">
+<div class="anchors"><span>Strongly disagree<br>−100</span><span>Disagree<br>−50</span><span>Neutral<br>0</span><span>Agree<br>+50</span><span>Strongly agree<br>+100</span></div></div>
+<label>Answer {{ q.index }}<br><input type="number" step="1" min="-100" max="100" required name="{{ q.id }}" value="{{ q.raw|default_if_none:'' }}"></label></div>
+<div class="row"><button type="button" class="neutral">Choose zero</button><small role="status"></small><button type="button" hidden class="retry">Retry</button></div>
+</section>{% endfor %}
+<button class="primary">Submit answers</button></form>
+{% if stage == 'SUPPLEMENTARY' %}{% include 'skip.html' %}{% endif %}
+<script defer src="/static/quiz.js"></script>
+{% endblock %}

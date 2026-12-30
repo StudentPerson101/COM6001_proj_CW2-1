@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "acronym": "ITEC",
+    "name": "passion",
+    "description": "You are mainly drawn to the discipline because you enjoy it for its own sake. Its specific topics and activities are a major part of that appeal. What the discipline can help you achieve matters more to you than its broader meaning or significance.",
+    "reference_order": 1,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 2,
+    "acronym": "ITCE",
+    "name": "hobbyistic",
+    "description": "You are mainly drawn to the discipline because you enjoy it and find its specific topics and activities interesting. Its bigger ideas also appeal to you, while what you can gain from pursuing it matters least. This type of motivation is not limited to hobbies.",
+    "reference_order": 2,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 3,
+    "acronym": "ICET",
+    "name": "philosophical",
+    "description": "You are mainly drawn to the discipline because you find it interesting in itself, especially its bigger ideas and what they mean. The things you can achieve through the discipline also matter to you, more so than its specific topics and activities.",
+    "reference_order": 3,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 4,
+    "acronym": "ICTE",
+    "name": "scholarly",
+    "description": "You are mainly drawn to the discipline because you enjoy learning about it for its own sake. You are particularly interested in its bigger ideas, followed by its specific topics and methods. What you can gain from pursuing it is less important to you than understanding the discipline.",
+    "reference_order": 4,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 5,
+    "acronym": "IETC",
+    "name": "entrepreneurial",
+    "description": "You are mainly drawn to the discipline because you enjoy it, but what it can help you achieve is also important. You are more interested in its specific topics and activities than in its broader meaning. This does not necessarily mean you want to start a business.",
+    "reference_order": 5,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 6,
+    "acronym": "IECT",
+    "name": "aspirational",
+    "description": "You are mainly drawn to the discipline because you find it interesting in itself. You also value the opportunities it offers and what it could help you achieve. Its bigger ideas and wider significance appeal to you more than its specific topics and activities.",
+    "reference_order": 6,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 7,
+    "acronym": "EITC",
+    "name": "enterprising",
+    "description": "You are mainly drawn to the discipline because of what it can help you achieve. You also find the discipline itself interesting and enjoyable. Its specific topics and activities appeal to you more than its broader meaning or significance.",
+    "reference_order": 7,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 8,
+    "acronym": "EICT",
+    "name": "purposeful",
+    "description": "You are mainly drawn to the discipline because it can help you achieve goals that matter to you. You also value the discipline for its own sake. You are more interested in its bigger ideas and significance than in its specific topics and activities.",
+    "reference_order": 8,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 9,
+    "acronym": "ETCI",
+    "name": "utilitarian",
+    "description": "You are mainly drawn to the discipline because of what you can gain from it. You are especially interested in the specific knowledge, methods and activities it offers. Its bigger ideas matter more to you than enjoying the discipline for its own sake.",
+    "reference_order": 9,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 10,
+    "acronym": "ETIC",
+    "name": "occupational",
+    "description": "You are mainly drawn to the discipline because of the opportunities or benefits it offers. Its specific topics and activities are also important to you. Enjoying the discipline itself matters more to you than its broader meaning. This can apply to pursuits other than paid work.",
+    "reference_order": 10,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 11,
+    "acronym": "ECIT",
+    "name": "strategic",
+    "description": "You are mainly drawn to the discipline because of what it can help you achieve. You are especially interested in its bigger ideas and how it fits into your wider goals. Enjoying the discipline itself matters more to you than its specific topics and activities.",
+    "reference_order": 11,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 12,
+    "acronym": "ECTI",
+    "name": "instrumental",
+    "description": "You are mainly drawn to the discipline because it can help you achieve other goals. Its bigger ideas and wider significance are your next area of interest, followed by its specific topics and methods. Enjoying the discipline for its own sake is less important to you.",
+    "reference_order": 12,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 13,
+    "acronym": "TICE",
+    "name": "inventive",
+    "description": "You are mainly drawn to the specific topics, methods and activities within the discipline. You also enjoy the discipline for its own sake. Its bigger ideas appeal to you more than the benefits you might gain from pursuing it.",
+    "reference_order": 13,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 14,
+    "acronym": "TIEC",
+    "name": "artisanal",
+    "description": "You are mainly drawn to the specific topics, methods and activities within the discipline. You also enjoy the discipline itself. What it can help you achieve matters more to you than its broader meaning or significance.",
+    "reference_order": 14,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 15,
+    "acronym": "TCEI",
+    "name": "methodical",
+    "description": "You are mainly drawn to the specific topics, methods and processes within the discipline. You are also interested in its bigger ideas and how its different parts relate to them. What you can gain from pursuing it matters more to you than enjoying the discipline for its own sake.",
+    "reference_order": 15,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 16,
+    "acronym": "TCIE",
+    "name": "analytical",
+    "description": "You are mainly drawn to the specific topics and methods within the discipline. You are also interested in the bigger ideas behind them. Enjoying the discipline for its own sake matters more to you than the benefits you might gain from pursuing it.",
+    "reference_order": 16,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 17,
+    "acronym": "TECI",
+    "name": "applied",
+    "description": "You are mainly drawn to the specific knowledge, methods and activities within the discipline. What pursuing it can help you achieve is also important. Its bigger ideas appeal to you more than enjoying the discipline for its own sake.",
+    "reference_order": 17,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 18,
+    "acronym": "TEIC",
+    "name": "professional",
+    "description": "You are mainly drawn to the specific topics, methods and activities within the discipline, followed by the opportunities it offers. You value enjoying the discipline itself more than its broader meaning or significance. This does not imply that you work in the discipline.",
+    "reference_order": 18,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 19,
+    "acronym": "CETI",
+    "name": "vocational",
+    "description": "You are mainly drawn to the bigger ideas and wider significance of the discipline. What pursuing it can help you achieve is also important. Its specific topics and activities appeal to you more than enjoying the discipline for its own sake.",
+    "reference_order": 19,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 20,
+    "acronym": "CEIT",
+    "name": "visionary",
+    "description": "You are mainly drawn to the bigger ideas, meaning and possibilities associated with the discipline. You also value what pursuing it can help you achieve. You are more interested in the discipline for its own sake than in its specific topics and activities.",
+    "reference_order": 20,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 21,
+    "acronym": "CTEI",
+    "name": "systematic",
+    "description": "You are mainly drawn to the bigger ideas behind the discipline and what they mean. You are also interested in its specific topics and methods. What you can gain from pursuing the discipline matters more to you than enjoying it for its own sake.",
+    "reference_order": 21,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 22,
+    "acronym": "CTIE",
+    "name": "investigative",
+    "description": "You are mainly drawn to the bigger ideas and wider significance of the discipline. You are also interested in exploring its specific topics and methods. Enjoying the discipline for its own sake matters more to you than what you can gain from pursuing it.",
+    "reference_order": 22,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 23,
+    "acronym": "CITE",
+    "name": "contemplative",
+    "description": "You are mainly drawn to the bigger ideas and meaning of the discipline. You also enjoy exploring the discipline for its own sake. Its specific topics and activities appeal to you more than the benefits you might gain from pursuing it.",
+    "reference_order": 23,
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 24,
+    "acronym": "CIET",
+    "name": "idealistic",
+    "description": "You are mainly drawn to the bigger ideas and wider significance of the discipline. You also find the discipline itself interesting. What it can help you achieve matters more to you than its specific topics and activities.",
+    "reference_order": 24,
+    "reference_version": "mdi-reference-v1"
+  }
+]

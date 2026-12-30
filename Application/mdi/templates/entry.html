@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}
+<h1>Start a quiz</h1><p>Name the subject or career you want to explore. Think about it each time you see “this discipline” in the quiz.</p>
+<section><form method="post">{% csrf_token %}
+<label>Project name <input name="name" required placeholder="e.g. Computer science" value="{{ name }}"></label>
+<button class="primary">Start questionnaire</button></form></section>
+{% endblock %}

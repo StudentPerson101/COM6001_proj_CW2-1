@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "code": "I",
+    "bank": "PRIMARY",
+    "group_code": "origin",
+    "short_definition": "inherent value",
+    "full_definition": "The discipline itself is intrinsically enjoyable or interesting to the individual.",
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 2,
+    "code": "E",
+    "bank": "PRIMARY",
+    "group_code": "origin",
+    "short_definition": "instrumental value",
+    "full_definition": "The individual is interested in the discipline because of associated outcomes or benefits, or because the discipline acts as a conduit or stepping stone to another interest.",
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 3,
+    "code": "T",
+    "bank": "PRIMARY",
+    "group_code": "focus",
+    "short_definition": "constituent subject matter",
+    "full_definition": "Specific parts of the discipline interest the individual.",
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 4,
+    "code": "C",
+    "bank": "PRIMARY",
+    "group_code": "focus",
+    "short_definition": "abstract significance",
+    "full_definition": "The idea of studying or pursuing the discipline interests the individual because of its abstract implications.",
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 5,
+    "code": "N",
+    "bank": "SUPPLEMENTARY",
+    "group_code": null,
+    "short_definition": "neutral relationship",
+    "full_definition": "The individual’s responses suggest an absence of a definite position or a neutral relationship towards the subject.",
+    "reference_version": "mdi-reference-v1"
+  },
+  {
+    "id": 6,
+    "code": "D",
+    "bank": "SUPPLEMENTARY",
+    "group_code": null,
+    "short_definition": "lack of interest",
+    "full_definition": "The individual’s responses suggest a lack of interest in, or attraction towards, the subject.",
+    "reference_version": "mdi-reference-v1"
+  }
+]

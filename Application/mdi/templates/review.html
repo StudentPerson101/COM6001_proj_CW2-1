@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}
+<h1>{{ p.name }}</h1><a href="/data/">Back to Data</a>
+{% for stage,rows,n in groups %}<section><h2>{{ stage|title }} · {{ n }} of {{ rows|length }} saved</h2>
+{% for q in rows %}<p>{{ q.index }}. {{ q.statement }}<br><b>Your answer · {{ q.raw|default_if_none:"Unanswered" }}</b></p>{% endfor %}</section>{% endfor %}
+{% endblock %}

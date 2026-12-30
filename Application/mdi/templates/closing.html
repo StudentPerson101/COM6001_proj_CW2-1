@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Closing MDI</title>
+<h1>MDI is closing.</h1><p>Your saved work has been retained. You may now safely close this tab.</p>
+<form id="ack" action="/closed/" method="post">{% csrf_token %}</form>
+<script nonce="{{ nonce }}">window.addEventListener('load',()=>navigator.sendBeacon('/closed/',new FormData(document.querySelector('#ack'))));</script>
+</html>

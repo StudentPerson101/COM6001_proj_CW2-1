@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "model_version_id": "primary-model-v1",
+    "section_key": "purpose",
+    "title": "Purpose and limitations",
+    "body": "MDI models four independent dimensions of motivation towards a named subject, discipline, occupation or area of study. It is a descriptive prototype, not a diagnostic instrument; scores and rank labels do not establish personal qualities.",
+    "display_order": 1
+  },
+  {
+    "id": 2,
+    "model_version_id": "primary-model-v1",
+    "section_key": "dimensions",
+    "title": "Motivation dimensions",
+    "body": "Origin asks why a discipline attracts an individual: Internal (inherent value) and External (instrumental value). Focus asks what attracts them: Technical (constituent subject matter) and Conceptual (abstract significance). The four dimensions are independent; the full definitions are stored in the versioned dimension reference.",
+    "display_order": 2
+  },
+  {
+    "id": 3,
+    "model_version_id": "primary-model-v1",
+    "section_key": "question_bank",
+    "title": "Question bank and random selection",
+    "body": "The primary bank contains 64 variants, organised as eight two-variant pairs per dimension, four directly and four reversely keyed. The server randomly selects one variant from each pair and shuffles the 32 questions across dimensions. Unselected alternatives remain available in future attempts. The selection and order persist; users cannot configure the selection.",
+    "display_order": 3
+  },
+  {
+    "id": 4,
+    "model_version_id": "primary-model-v1",
+    "section_key": "answers",
+    "title": "Responses and scoring",
+    "body": "Agreement anchors are Strongly disagree (-100), Disagree (-50), Neutral (0), Agree (+50) and Strongly agree (+100). All whole integers from -100 through +100 may be selected using the slider or matching numeric entry. Only an explicit valid answer creates a response. A scoring key k of +1 or -1 gives contribution v = k × raw answer. Eight contributions sum to each category total, from -800 to +800. Zero can arise from explicit neutral responses or cancellation.",
+    "display_order": 4
+  },
+  {
+    "id": 5,
+    "model_version_id": "primary-model-v1",
+    "section_key": "relationship",
+    "title": "Overall relationship",
+    "body": "R is the sum of the four signed primary dimension totals (range -3200 to +3200). R > 0 means overall positive relationship; R = 0 means net-zero relationship; R < 0 means overall negative relationship. Net zero can arise from cancellation and is not evidence of neutrality or disinterest.",
+    "display_order": 5
+  },
+  {
+    "id": 6,
+    "model_version_id": "primary-model-v1",
+    "section_key": "metres",
+    "title": "Signed metre percentages",
+    "body": "For each primary dimension, M = S / 800 × 100. The signed percentage runs from -100% to +100% and is exact to at most three decimal places. Positive, negative and zero values are distinguished by signed labels and green, red and neutral-grey display colours. These are not probabilities, shares of a total or polarity percentages.",
+    "display_order": 6
+  },
+  {
+    "id": 7,
+    "model_version_id": "primary-model-v1",
+    "section_key": "archetypes",
+    "title": "Archetypes and tied ranks",
+    "body": "Order dimensions by descending signed numerical score, never absolute magnitude. The four-letter ordering maps to one of 24 versioned archetypes; display the linked names and descriptions. Equal scores share a rank; show every ordering compatible with the ties in reference-table order, without preferring any. All four equal yields 24 candidates. A high rank need not indicate a positive total.",
+    "display_order": 7
+  },
+  {
+    "id": 8,
+    "model_version_id": "primary-model-v1",
+    "section_key": "polarity",
+    "title": "Polarity",
+    "body": "Calculate origin from I/E, focus from T/C and overall directly from all four dimension totals. For mixed-sign sets, tP is the sum of positive totals and tN the signed sum of negative totals. P = (1 - abs(tP + tN)/(tP - tN)) × 100. Otherwise store ineligible and show 0.00% Unpolarised. For eligible scopes, 0 < P <= 25 is Somewhat polarised; 25 < P <= 50 is Polarised; 50 < P <= 75 is Quite polarised; 75 < P <= 100 is Very polarised. Classify before rounding to two decimals. Polarity is relative sign balance, not motivation strength.",
+    "display_order": 8
+  },
+  {
+    "id": 9,
+    "model_version_id": "primary-model-v1",
+    "section_key": "supplementary_trigger",
+    "title": "Supplementary assessment",
+    "body": "Offer the optional supplementary quiz only when every primary score lies within -100 to +100 inclusive. This near-zero condition is not a psychological classification. Eligible users may start or explicitly skip the quiz; see the linked supplementary Codex for the separate model.",
+    "display_order": 9
+  },
+  {
+    "id": 10,
+    "model_version_id": "supplementary-model-v1",
+    "section_key": "purpose",
+    "title": "Neutrality and disinterest",
+    "body": "Neutrality describes a relationship without a definite position; disinterest describes lack of interest or attraction. The categories are independent and are not extra primary dimensions. The actual statements operationalise the categories; descriptive outcomes are not clinical judgments.",
+    "display_order": 1
+  },
+  {
+    "id": 11,
+    "model_version_id": "supplementary-model-v1",
+    "section_key": "selection",
+    "title": "Supplementary question selection",
+    "body": "The bank contains 32 variants (16 per category) arranged in eight A/B pairs per category, four direct and four reverse. Choose one per pair automatically and shuffle all 16 selected statements; retain the exact selection and order. The user cannot configure the questionnaire. Use the same explicit signed integer responses as the primary quiz.",
+    "display_order": 2
+  },
+  {
+    "id": 12,
+    "model_version_id": "supplementary-model-v1",
+    "section_key": "scoring",
+    "title": "Supplementary scoring",
+    "body": "Each category total is the sum of its eight signed keyed contributions, with a range from -800 to +800. Supplementary scores do not change primary scores, archetypes or polarity calculations.",
+    "display_order": 3
+  },
+  {
+    "id": 13,
+    "model_version_id": "supplementary-model-v1",
+    "section_key": "classification",
+    "title": "Supplementary classification",
+    "body": "If N > D and N > 0, record Neutrality-dominant. If D > N and D > 0, record Disinterest-dominant. If N = D and N > 0, record Mixed (equally endorsed). If N <= 0 and D <= 0, record Inconclusive (neither category positively endorsed). Only completed supplementary assessments receive scores and a classification; skipped or ineligible ones do not.",
+    "display_order": 4
+  }
+]

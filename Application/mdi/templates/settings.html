@@ -1,0 +1,40 @@
+{% extends "base.html" %}{% block content %}
+<h1>Display settings</h1>
+<p>Drag across a colour map to choose a colour. Move the strip on its right to make it lighter or darker. You can also type a hex code or adjust the red, green and blue sliders.</p>
+<form id="palette">
+<div class="row palette-actions">
+<strong id="editing"></strong>
+<button class="primary">Save colours</button>
+<button type="button" id="reset">Reset to default colours</button>
+<span id="colour-status" role="status"></span>
+</div>
+<h2>Backgrounds</h2>
+<div class="pickers" id="backgrounds">
+<section class="sample">
+<h3>Live preview</h3>
+<div class="sample-page">
+<div class="sample-panel">
+<strong>Sample panel</strong>
+<p>Check the text and outlines.</p>
+<label>Example <input readonly value="Your answer"></label>
+<button class="primary" type="button">Main action</button>
+<button type="button" id="preview">Menu preview</button>
+</div></div>
+<small id="contrast"></small>
+</section>
+</div>
+<p>Open a group to adjust its colours. Changes apply to the current mode. Positive, negative and zero scores keep their own colours.</p>
+<div id="groups"></div>
+</form>
+<template id="picker">
+<fieldset>
+<legend></legend>
+<label class="hex"><span class="swatch"></span> Hex <input required pattern="#[a-fA-F0-9]{6}" maxlength="7" spellcheck="false" autocomplete="off"></label>
+<div class="picker-body">
+<div class="map" tabindex="0" role="group" aria-label="Colour map. Use left and right for hue, up and down for saturation."><span></span></div>
+<input class="lightness" type="range" min="0" max="1000" step="5" aria-label="Lightness">
+</div>
+<div class="channels"></div>
+</fieldset>
+</template>
+{% endblock %}

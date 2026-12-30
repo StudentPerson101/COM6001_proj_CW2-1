@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<h1>{{ p.name }}</h1><section><h2>Explore neutrality and disinterest?</h2>
+<p>Each of your four scores is between −100 and +100. You might feel torn about this subject, or you might have little interest in it. Answer 16 more statements to explore the difference. Your main results won’t change.</p>
+<form method="post" action="/decision/{{ p.pk }}/">{% csrf_token %}<button name="action" value="start" class="primary">Start supplementary quiz</button></form></section>
+{% include 'skip.html' %}{% endblock %}
